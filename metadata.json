@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sekolah Melayani — Portal Aspirasi \u0026 Informasi Siswa",
+  "description": "Sistem layanan aspirasi siswa, tindak lanjut transparan, kemitraan, dan informasi resmi dalam Sekolah Melayani.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
